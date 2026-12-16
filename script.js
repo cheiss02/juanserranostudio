@@ -64,7 +64,10 @@ var photos = [
     es:{title:"Día de Partido", place:"Las Vegas · Estadio Allegiant", note:"En la cancha antes del partido, mirando hacia la afición. Algunos momentos son sobre los aficionados, no sobre el juego."}},
   {id:"21", tall:false,
     en:{title:"Behind the Lens", place:"Southern California", note:"Proof, mostly, that someone is holding the camera."},
-    es:{title:"Detrás del Lente", place:"Sur de California", note:"Prueba, sobre todo, de que alguien sostiene la cámara."}}
+    es:{title:"Detrás del Lente", place:"Sur de California", note:"Prueba, sobre todo, de que alguien sostiene la cámara."}},
+  {id:"22", tall:false,
+    en:{title:"Pink Out", place:"Los Angeles · Galen Center", note:"One hand, full extension, the rim just out of frame. The whole bench leaned in with him."},
+    es:{title:"Noche Rosa", place:"Los Ángeles · Galen Center", note:"Una mano, extensión total, el aro casi fuera de cuadro. Toda la banca se inclinó con él."}}
 ];
 var N = photos.length;
 function pt(p){ return p[currentLang] || p.en; }
@@ -210,7 +213,7 @@ function finishSplashDone(){
   cbs.forEach(function(cb){ cb(); });
 }
 
-var splashTotal = N + 1; /* 21 stills + film */
+var splashTotal = N + 1; /* stills + film */
 var splashLoaded = 0;
 var splashStarted = performance.now();
 var splashMinTimer = null, splashMaxTimer = null, splashFinished = false;
