@@ -56,9 +56,9 @@ var photos = [
   {id:"18", tall:false,
     en:{title:"All Smiles", place:"FIFA World Cup 2026 Final Draw", note:"A warm, easy portrait backstage at a major football event."},
     es:{title:"Buena Cara", place:"Sorteo Final de la Copa Mundial FIFA 2026", note:"Un retrato cálido y relajado detrás de cámaras en un gran evento de fútbol."}},
-  {id:"01", tall:false,
-    en:{title:"Game Face", place:"Southern California", note:"A close-up focus before the play unfolds — the look every athlete gets when the moment matters."},
-    es:{title:"Cara de Juego", place:"Sur de California", note:"Un primer plano de concentración antes de que la jugada se desarrolle — la mirada que todo atleta tiene cuando el momento importa."}},
+  {id:"19", tall:false,
+    en:{title:"Champions", place:"Campeones Cup · Dignity Health Sports Park", note:"Toluca in the locker room after beating LA Galaxy, the trophy finally in hand and the celebration still dripping off them."},
+    es:{title:"Campeones", place:"Campeones Cup · Dignity Health Sports Park", note:"Toluca en el vestidor tras vencer al LA Galaxy, con el trofeo por fin en las manos y todavía empapados de la celebración."}},
   {id:"02", tall:false,
     en:{title:"Breaking Away", place:"Southern California", note:"A midfielder splits the defense while a fallen opponent and the referee's call hang in the same frame."},
     es:{title:"Rompiendo la Defensa", place:"Sur de California", note:"Un mediocampista rompe la defensa mientras un rival caído y la señal del árbitro quedan en el mismo cuadro."}},
@@ -72,7 +72,7 @@ var N = photos.length;
    used to be forced into 3:2 landscape cards and lost heads/feet).
    Add an entry here when a new photo is added. */
 var ASPECT = {"01":1.33,"02":1.47,"03":1.5,"04":1.5,"05":1.5,"06":1.5,"07":1.5,"08":1.41,
-  "09":0.67,"10":0.67,"11":0.67,"12":0.53,"13":0.67,"14":1.5,"15":1.5,"16":1.5,"17":1.5,"18":1.5};
+  "09":0.67,"10":0.67,"11":0.67,"12":0.53,"13":0.67,"14":1.5,"15":1.5,"16":1.5,"17":1.5,"18":1.5,"19":1.5};
 photos.forEach(function(p){
   p.ar = ASPECT[p.id] || 1.5;
   p.tall = p.ar < 1;
@@ -165,7 +165,7 @@ function finishSplashDone(){
   cbs.forEach(function(cb){ cb(); });
 }
 
-var splashTotal = N + 1; /* 21 stills + film */
+var splashTotal = N + 1; /* stills + film */
 var splashLoaded = 0;
 var splashStarted = performance.now();
 var splashMinTimer = null, splashMaxTimer = null, splashFinished = false;
