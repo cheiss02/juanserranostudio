@@ -59,12 +59,18 @@ var photos = [
   {id:"19", tall:false,
     en:{title:"Champions", place:"Campeones Cup · Dignity Health Sports Park", note:"Toluca in the locker room after beating LA Galaxy, the trophy finally in hand and the celebration still dripping off them."},
     es:{title:"Campeones", place:"Campeones Cup · Dignity Health Sports Park", note:"Toluca en el vestidor tras vencer al LA Galaxy, con el trofeo por fin en las manos y todavía empapados de la celebración."}},
-  {id:"02", tall:false,
-    en:{title:"Breaking Away", place:"Southern California", note:"A midfielder splits the defense while a fallen opponent and the referee's call hang in the same frame."},
-    es:{title:"Rompiendo la Defensa", place:"Sur de California", note:"Un mediocampista rompe la defensa mientras un rival caído y la señal del árbitro quedan en el mismo cuadro."}},
-  {id:"03", tall:false,
-    en:{title:"Eyes on the Ball", place:"Southern California", note:"Full stride, eyes locked on the ball in the air — the instant before contact."},
-    es:{title:"Ojos en el Balón", place:"Sur de California", note:"A toda velocidad, con la mirada fija en el balón en el aire — el instante antes del contacto."}}
+  {id:"20", tall:true,
+    en:{title:"Flex", place:"Club América vs. Inter Miami", note:"América's captain flexes for the stands, armband on and nothing held back."},
+    es:{title:"Músculo", place:"Club América vs. Inter Miami", note:"El capitán del América presume para la tribuna, con el gafete puesto y sin guardarse nada."}},
+  {id:"21", tall:true,
+    en:{title:"Number 10", place:"Club América vs. Inter Miami", note:"Inter Miami's No. 10 walks through warm-ups, two balls at his feet and the stadium still filling in behind him."},
+    es:{title:"El Número 10", place:"Club América vs. Inter Miami", note:"El número 10 del Inter Miami camina durante el calentamiento, con dos balones a sus pies y el estadio aún llenándose detrás."}},
+  {id:"22", tall:true,
+    en:{title:"Warm-Ups", place:"Club América vs. Inter Miami", note:"Inter Miami gathers on the pitch before kickoff, the yellow of the América crowd blurring the stands behind them."},
+    es:{title:"Calentamiento", place:"Club América vs. Inter Miami", note:"El Inter Miami se reúne en la cancha antes del inicio, con el amarillo de la afición del América difuminando las gradas."}},
+  {id:"23", tall:true,
+    en:{title:"La Catrina", place:"Mexico Matchday", note:"Painted as a catrina, arm raised in green, white and red. The stands have their own stars."},
+    es:{title:"La Catrina", place:"Partido de México", note:"Pintada de catrina, con el brazo en alto de verde, blanco y rojo. La tribuna también tiene sus estrellas."}}
 ];
 var N = photos.length;
 /* Real width/height ratio of each file in assets/photos — sphere cards
@@ -72,7 +78,8 @@ var N = photos.length;
    used to be forced into 3:2 landscape cards and lost heads/feet).
    Add an entry here when a new photo is added. */
 var ASPECT = {"01":1.33,"02":1.47,"03":1.5,"04":1.5,"05":1.5,"06":1.5,"07":1.5,"08":1.41,
-  "09":0.67,"10":0.67,"11":0.67,"12":0.53,"13":0.67,"14":1.5,"15":1.5,"16":1.5,"17":1.5,"18":1.5,"19":1.5};
+  "09":0.67,"10":0.67,"11":0.67,"12":0.53,"13":0.67,"14":1.5,"15":1.5,"16":1.5,"17":1.5,"18":1.5,"19":1.5,
+  "20":0.67,"21":0.67,"22":0.67,"23":0.67};
 photos.forEach(function(p){
   p.ar = ASPECT[p.id] || 1.5;
   p.tall = p.ar < 1;
