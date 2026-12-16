@@ -60,17 +60,17 @@ var photos = [
     en:{title:"Champions", place:"Campeones Cup · Dignity Health Sports Park", note:"Toluca in the locker room after beating LA Galaxy, the trophy finally in hand and the celebration still dripping off them."},
     es:{title:"Campeones", place:"Campeones Cup · Dignity Health Sports Park", note:"Toluca en el vestidor tras vencer al LA Galaxy, con el trofeo por fin en las manos y todavía empapados de la celebración."}},
   {id:"20", tall:true,
-    en:{title:"Goal Flex", place:"Club América vs. Inter Miami", note:"Henry Martín flexes for the stands after scoring against Inter Miami, captain's armband on and nothing held back."},
-    es:{title:"Festejo de Gol", place:"Club América vs. Inter Miami", note:"Henry Martín presume para la tribuna tras anotar contra el Inter Miami, con el gafete de capitán puesto y sin guardarse nada."}},
+    en:{title:"Goal Flex", place:"Las Vegas · Allegiant Stadium", note:"Henry Martín flexes for the stands after scoring against Inter Miami, captain's armband on and nothing held back."},
+    es:{title:"Festejo de Gol", place:"Las Vegas · Estadio Allegiant", note:"Henry Martín presume para la tribuna tras anotar contra el Inter Miami, con el gafete de capitán puesto y sin guardarse nada."}},
   {id:"21", tall:true,
-    en:{title:"Messi Warms Up", place:"Club América vs. Inter Miami", note:"Lionel Messi walks through warm-ups, two balls at his feet and the stadium still filling in behind him."},
-    es:{title:"Messi en Calentamiento", place:"Club América vs. Inter Miami", note:"Lionel Messi camina durante el calentamiento, con dos balones a sus pies y el estadio aún llenándose detrás."}},
+    en:{title:"Messi Warms Up", place:"Las Vegas · Allegiant Stadium", note:"Lionel Messi walks through warm-ups, two balls at his feet and the stadium still filling in behind him."},
+    es:{title:"Messi en Calentamiento", place:"Las Vegas · Estadio Allegiant", note:"Lionel Messi camina durante el calentamiento, con dos balones a sus pies y el estadio aún llenándose detrás."}},
   {id:"22", tall:true,
-    en:{title:"Warm-Ups", place:"Club América vs. Inter Miami", note:"Inter Miami gathers on the pitch before kickoff, the yellow of the América crowd blurring the stands behind them."},
-    es:{title:"Calentamiento", place:"Club América vs. Inter Miami", note:"El Inter Miami se reúne en la cancha antes del inicio, con el amarillo de la afición del América difuminando las gradas."}},
+    en:{title:"Warm-Ups", place:"Las Vegas · Allegiant Stadium", note:"Inter Miami gathers on the pitch before kickoff, the yellow of the América crowd blurring the stands behind them."},
+    es:{title:"Calentamiento", place:"Las Vegas · Estadio Allegiant", note:"El Inter Miami se reúne en la cancha antes del inicio, con el amarillo de la afición del América difuminando las gradas."}},
   {id:"23", tall:true,
-    en:{title:"La Catrina", place:"Mexico Matchday", note:"Painted as a catrina, arm raised in green, white and red. The stands have their own stars."},
-    es:{title:"La Catrina", place:"Partido de México", note:"Pintada de catrina, con el brazo en alto de verde, blanco y rojo. La tribuna también tiene sus estrellas."}}
+    en:{title:"La Catrina", place:"Los Angeles · Memorial Coliseum", note:"Painted as a catrina, arm raised in green, white and red. The stands have their own stars."},
+    es:{title:"La Catrina", place:"Los Ángeles · Memorial Coliseum", note:"Pintada de catrina, con el brazo en alto de verde, blanco y rojo. La tribuna también tiene sus estrellas."}}
 ];
 var N = photos.length;
 /* Real width/height ratio of each file in assets/photos — sphere cards
