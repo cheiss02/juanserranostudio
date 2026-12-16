@@ -3,80 +3,87 @@
 
 var photos = [
   {id:"01", tall:false,
-    en:{title:"Before the Whistle", place:"Southern California", note:"The work starts long before kickoff. Finding the angle, reading the light, and waiting for the moment the game decides to give."},
-    es:{title:"Antes del Silbatazo", place:"Sur de California", note:"El trabajo comienza mucho antes del saque inicial. Buscando el ángulo, leyendo la luz, y esperando el momento que el juego decide entregar."}},
+    en:{title:"Game Face", place:"Southern California", note:"A close-up focus before the play unfolds — the look every athlete gets when the moment matters."},
+    es:{title:"Cara de Juego", place:"Sur de California", note:"Un primer plano de concentración antes de que la jugada se desarrolle — la mirada que todo atleta tiene cuando el momento importa."}},
   {id:"02", tall:false,
-    en:{title:"Final Buzzer", place:"Southern California", note:"Half a second after the clock hit zero. Everything the season was building toward, in one frame."},
-    es:{title:"Silbatazo Final", place:"Sur de California", note:"Medio segundo después de que el reloj llegó a cero. Todo lo que la temporada venía construyendo, en un solo cuadro."}},
+    en:{title:"Breaking Away", place:"Southern California", note:"A midfielder splits the defense while a fallen opponent and the referee's call hang in the same frame."},
+    es:{title:"Rompiendo la Defensa", place:"Sur de California", note:"Un mediocampista rompe la defensa mientras un rival caído y la señal del árbitro quedan en el mismo cuadro."}},
   {id:"03", tall:false,
-    en:{title:"First Serve", place:"Southern California", note:"The toss hangs in the air for less than a second. That is the whole window."},
-    es:{title:"Primer Saque", place:"Sur de California", note:"El saque queda suspendido en el aire por menos de un segundo. Esa es toda la ventana."}},
+    en:{title:"Eyes on the Ball", place:"Southern California", note:"Full stride, eyes locked on the ball in the air — the instant before contact."},
+    es:{title:"Ojos en el Balón", place:"Sur de California", note:"A toda velocidad, con la mirada fija en el balón en el aire — el instante antes del contacto."}},
   {id:"04", tall:false,
-    en:{title:"Eyes on the Ball", place:"Southern California", note:"Nobody in the frame is looking at the camera. That is exactly how it should be."},
-    es:{title:"Ojos en el Balón", place:"Sur de California", note:"Nadie en el cuadro mira a la cámara. Así es exactamente como debe ser."}},
+    en:{title:"After the Bell", place:"Southern California", note:"A fighter takes in the ring and the crowd in the seconds after the round ends."},
+    es:{title:"Después de la Campana", place:"Sur de California", note:"Un boxeador observa el cuadrilátero y al público en los segundos después de terminar el asalto."}},
   {id:"05", tall:false,
-    en:{title:"Full Extension", place:"Southern California", note:"Every muscle committed at once. A thousandth of a second is the only shutter speed that tells the truth here."},
-    es:{title:"Extensión Total", place:"Sur de California", note:"Cada músculo comprometido a la vez. Una milésima de segundo es la única velocidad de obturación que dice la verdad aquí."}},
+    en:{title:"Team Celebration", place:"Southern California", note:"The whole bench closes in on the goal scorer — pure, unscripted celebration."},
+    es:{title:"Celebración de Equipo", place:"Sur de California", note:"Todo el banquillo se junta alrededor de quien anotó el gol — celebración pura, sin guion."}},
   {id:"06", tall:false,
-    en:{title:"The Huddle", place:"Southern California", note:"What gets said in here never makes the scoreboard, but you can see it on every face."},
-    es:{title:"La Reunión", place:"Sur de California", note:"Lo que se dice aquí nunca llega al marcador, pero se ve en cada rostro."}},
+    en:{title:"Fight Night", place:"Southern California", note:"Arms raised on the ropes, the crowd answering back — a professional boxing card under the lights."},
+    es:{title:"Noche de Boxeo", place:"Sur de California", note:"Brazos en alto sobre las cuerdas, el público respondiendo — una velada de boxeo profesional bajo las luces."}},
   {id:"07", tall:false,
-    en:{title:"Under the Lights", place:"Southern California", note:"Night games change everything. The stadium becomes the light source and the players become the story."},
-    es:{title:"Bajo las Luces", place:"Sur de California", note:"Los partidos nocturnos lo cambian todo. El estadio se convierte en la fuente de luz y los jugadores se convierten en la historia."}},
+    en:{title:"Team Photo", place:"Southern California", note:"Paris Saint-Germain lines up on the pitch before kickoff, a full house behind them."},
+    es:{title:"Foto de Equipo", place:"Sur de California", note:"El Paris Saint-Germain se alinea en la cancha antes del inicio, con el estadio lleno detrás."}},
   {id:"08", tall:false,
-    en:{title:"Off the Bench", place:"Southern California", note:"The ones waiting their turn carry as much of the game as the ones on the field."},
-    es:{title:"Desde la Banca", place:"Sur de California", note:"Los que esperan su turno cargan tanto el peso del juego como los que están en la cancha."}},
+    en:{title:"Drive to the Basket", place:"Southern California", note:"A USC guard finishes through traffic on a pink-themed night at the arena."},
+    es:{title:"Camino a la Canasta", place:"Sur de California", note:"Un guardia de USC termina la jugada entre la defensa, en una noche de uniformes rosas en el gimnasio."}},
   {id:"09", tall:false,
-    en:{title:"Set Point", place:"Southern California", note:"The gym goes quiet right before it explodes. I shoot the quiet."},
-    es:{title:"Punto de Set", place:"Sur de California", note:"El gimnasio se queda en silencio justo antes de explotar. Yo fotografío el silencio."}},
+    en:{title:"Toe to Toe", place:"Southern California", note:"Two fighters in the exchange — the moment a bout is actually decided."},
+    es:{title:"Frente a Frente", place:"Sur de California", note:"Dos boxeadores en el intercambio — el momento en que realmente se decide una pelea."}},
   {id:"10", tall:false,
-    en:{title:"Contact", place:"Southern California", note:"Ball, hand, and timing meeting in the same instant. Miss it by a frame and it never happened."},
-    es:{title:"Contacto", place:"Sur de California", note:"Balón, mano y tiempo encontrándose en el mismo instante. Falla por un cuadro y nunca sucedió."}},
+    en:{title:"Arm Raised", place:"Southern California", note:"The instant a fighter's hand goes up and the result becomes official."},
+    es:{title:"Brazo en Alto", place:"Sur de California", note:"El instante en que se levanta la mano de un boxeador y el resultado se hace oficial."}},
   {id:"11", tall:false,
-    en:{title:"The Stands", place:"Southern California", note:"Some of the best faces in sports are never on the roster."},
-    es:{title:"Las Gradas", place:"Sur de California", note:"Algunos de los mejores rostros del deporte nunca están en la alineación."}},
+    en:{title:"Before the Whistle", place:"Southern California", note:"Hand over heart for the anthem, young ballboys standing close — the quiet before kickoff."},
+    es:{title:"Antes del Silbatazo", place:"Sur de California", note:"Mano en el corazón durante el himno, con los recogebalones a su lado — la calma antes del inicio."}},
   {id:"12", tall:false,
-    en:{title:"Low Angle", place:"Southern California", note:"Down on the turf at field level, the only angle that makes an athlete look the way the game feels."},
-    es:{title:"Ángulo Bajo", place:"Sur de California", note:"Abajo, a nivel del césped, el único ángulo que hace que un atleta se vea como se siente el juego."}},
-  {id:"13", tall:false,
-    en:{title:"Breakaway", place:"Southern California", note:"I panned with the play and let the background fall apart behind it."},
-    es:{title:"Escapada", place:"Sur de California", note:"Seguí la jugada con la cámara y dejé que el fondo se desvaneciera detrás."}},
+    en:{title:"Final Buzzer", place:"Southern California", note:"A player lets it out after the final horn — everything the game was building toward, in one frame."},
+    es:{title:"Silbatazo Final", place:"Sur de California", note:"Un jugador lo grita todo tras la chicharra final — todo lo que el partido venía construyendo, en un solo cuadro."}},
+  {id:"13", tall:true,
+    en:{title:"Full Extension", place:"Southern California", note:"Every muscle committed to the celebration — a thousandth of a second that tells the whole story."},
+    es:{title:"Extensión Total", place:"Sur de California", note:"Cada músculo entregado a la celebración — una milésima de segundo que cuenta toda la historia."}},
   {id:"14", tall:false,
-    en:{title:"After the Goal", place:"Southern California", note:"Celebration is the easiest moment to photograph and the hardest to photograph well."},
-    es:{title:"Después del Gol", place:"Sur de California", note:"La celebración es el momento más fácil de fotografiar y el más difícil de fotografiar bien."}},
+    en:{title:"Before the Interview", place:"FIFA World Cup 2026 Final Draw", note:"A quiet moment backstage before stepping in front of the cameras."},
+    es:{title:"Antes de la Entrevista", place:"Sorteo Final de la Copa Mundial FIFA 2026", note:"Un momento tranquilo detrás de cámaras, antes de pasar frente a los reflectores."}},
   {id:"15", tall:false,
-    en:{title:"Team Photo", place:"Southern California", note:"Everyone stands still for this one. It is the only frame in the season that waits for me."},
-    es:{title:"Foto de Equipo", place:"Sur de California", note:"Todos se quedan quietos para esta. Es el único cuadro de la temporada que me espera a mí."}},
+    en:{title:"On the Red Carpet", place:"FIFA World Cup 2026 Final Draw", note:"A couple pauses for a portrait against the official step-and-repeat."},
+    es:{title:"En la Alfombra Roja", place:"Sorteo Final de la Copa Mundial FIFA 2026", note:"Una pareja se detiene para un retrato frente al fondo oficial del evento."}},
   {id:"16", tall:false,
-    en:{title:"Game Face", place:"Southern California", note:"Warm-ups are where the focus shows. By kickoff it is already locked in."},
-    es:{title:"Cara de Juego", place:"Sur de California", note:"El calentamiento es donde se nota la concentración. Para el silbatazo inicial, ya está fija."}},
+    en:{title:"Media Night", place:"FIFA World Cup 2026 Final Draw", note:"A backstage portrait between interviews on draw night."},
+    es:{title:"Noche de Prensa", place:"Sorteo Final de la Copa Mundial FIFA 2026", note:"Un retrato detrás de cámaras entre entrevistas, la noche del sorteo."}},
   {id:"17", tall:false,
-    en:{title:"Rookie Season", place:"Southern California", note:"First year on the team and already playing like the moment matters."},
-    es:{title:"Temporada de Novato", place:"Sur de California", note:"Primer año en el equipo y ya juega como si el momento importara."}},
+    en:{title:"Center Stage", place:"FIFA World Cup 2026 Final Draw", note:"A portrait with the official match ball on the night of the draw."},
+    es:{title:"En el Centro", place:"Sorteo Final de la Copa Mundial FIFA 2026", note:"Un retrato con el balón oficial, la noche del sorteo."}},
   {id:"18", tall:false,
-    en:{title:"Sideline", place:"Southern California", note:"The coach saw the play before it happened. So did the camera, barely."},
-    es:{title:"Línea de Banda", place:"Sur de California", note:"El entrenador vio la jugada antes de que sucediera. La cámara también, por poco."}},
-  {id:"19", tall:false,
-    en:{title:"Last Light", place:"Southern California", note:"The sun dropped behind the bleachers mid-play. I underexposed and kept the shape."},
-    es:{title:"Última Luz", place:"Sur de California", note:"El sol cayó detrás de las gradas en plena jugada. Subexpuse y conservé la forma."}},
-  {id:"20", tall:true,
-    en:{title:"Matchday", place:"Las Vegas · Allegiant Stadium", note:"On the field before the match, looking up at the crowd. Some moments are about the fans, not the game."},
-    es:{title:"Día de Partido", place:"Las Vegas · Estadio Allegiant", note:"En la cancha antes del partido, mirando hacia la afición. Algunos momentos son sobre los aficionados, no sobre el juego."}},
-  {id:"21", tall:false,
-    en:{title:"Behind the Lens", place:"Southern California", note:"Proof, mostly, that someone is holding the camera."},
-    es:{title:"Detrás del Lente", place:"Sur de California", note:"Prueba, sobre todo, de que alguien sostiene la cámara."}},
-  {id:"22", tall:false,
-    en:{title:"Pink Out", place:"Los Angeles · Galen Center", note:"One hand, full extension, the rim just out of frame. The whole bench leaned in with him."},
-    es:{title:"Noche Rosa", place:"Los Ángeles · Galen Center", note:"Una mano, extensión total, el aro casi fuera de cuadro. Toda la banca se inclinó con él."}}
+    en:{title:"All Smiles", place:"FIFA World Cup 2026 Final Draw", note:"A warm, easy portrait backstage at a major football event."},
+    es:{title:"Buena Cara", place:"Sorteo Final de la Copa Mundial FIFA 2026", note:"Un retrato cálido y relajado detrás de cámaras en un gran evento de fútbol."}},
+  {id:"01", tall:false,
+    en:{title:"Game Face", place:"Southern California", note:"A close-up focus before the play unfolds — the look every athlete gets when the moment matters."},
+    es:{title:"Cara de Juego", place:"Sur de California", note:"Un primer plano de concentración antes de que la jugada se desarrolle — la mirada que todo atleta tiene cuando el momento importa."}},
+  {id:"02", tall:false,
+    en:{title:"Breaking Away", place:"Southern California", note:"A midfielder splits the defense while a fallen opponent and the referee's call hang in the same frame."},
+    es:{title:"Rompiendo la Defensa", place:"Sur de California", note:"Un mediocampista rompe la defensa mientras un rival caído y la señal del árbitro quedan en el mismo cuadro."}},
+  {id:"03", tall:false,
+    en:{title:"Eyes on the Ball", place:"Southern California", note:"Full stride, eyes locked on the ball in the air — the instant before contact."},
+    es:{title:"Ojos en el Balón", place:"Sur de California", note:"A toda velocidad, con la mirada fija en el balón en el aire — el instante antes del contacto."}}
 ];
 var N = photos.length;
+/* Real width/height ratio of each file in assets/photos — sphere cards
+   take the photo's own shape, so nothing gets cropped (portrait shots
+   used to be forced into 3:2 landscape cards and lost heads/feet).
+   Add an entry here when a new photo is added. */
+var ASPECT = {"01":1.33,"02":1.47,"03":1.5,"04":1.5,"05":1.5,"06":1.5,"07":1.5,"08":1.41,
+  "09":0.67,"10":0.67,"11":0.67,"12":0.53,"13":0.67,"14":1.5,"15":1.5,"16":1.5,"17":1.5,"18":1.5};
+photos.forEach(function(p){
+  p.ar = ASPECT[p.id] || 1.5;
+  p.tall = p.ar < 1;
+});
 function pt(p){ return p[currentLang] || p.en; }
 
 /* ---------- i18n ---------- */
 var UI = {
   en:{
-    title:"Juan Serrano — Capture the Moment Before It’s Gone",
-    metaDesc:"Sports photography by Juan Serrano of Serrano Studio Photography. From the first serve to the final buzzer, serving Southern California.",
+    title:"Serrano Studio Photography | Juan Serrano, Southern California Photographer",
+    metaDesc:"Juan Serrano of Serrano Studio Photography photographs quinceañeras, weddings, photoshoots and sports across Southern California, with photo booth add-ons. Book a session.",
     headlineWords:["Capture","the","Moment","Before","It’s","Gone."],
     menuLabel:"Menu",
     bio:"From the first serve to the final buzzer, Juan Serrano captures the split seconds that make every game worth remembering.",
@@ -86,13 +93,14 @@ var UI = {
     skip:"Skip",
     navPortfolio:"Portfolio", navServices:"Services", navAbout:"About", navContact:"Contact",
     addrLine:"Serving Southern California",
+    privacyLink:"Privacy", termsLink:"Terms",
     litClose:"Close",
-    ariaOpenMenu:"Open menu", ariaCloseMenu:"Close menu", ariaToggleGrid:"Toggle grid view",
+    ariaOpenMenu:"Open menu", ariaCloseMenu:"Close menu", ariaToggleGrid:"Toggle grid view", ariaBack:"Back to start", back:"Back",
     ariaWordmark:"Juan Serrano — Serrano Studio Photography"
   },
   es:{
-    title:"Juan Serrano — Captura el Momento Antes de Irse",
-    metaDesc:"Fotografía deportiva de Juan Serrano, de Serrano Studio Photography. Desde el primer saque hasta el silbatazo final, sirviendo al Sur de California.",
+    title:"Serrano Studio Photography | Juan Serrano, Fotógrafo en el Sur de California",
+    metaDesc:"Juan Serrano, de Serrano Studio Photography, fotografía quinceañeras, bodas, photoshoots y deportes en todo el Sur de California, con photobooth disponible. Reserva tu sesión.",
     headlineWords:["Captura","el","Momento","Antes","de","Irse."],
     menuLabel:"Menú",
     bio:"Desde el primer saque hasta el silbatazo final, Juan Serrano captura los instantes que hacen que cada partido valga la pena recordar.",
@@ -102,8 +110,9 @@ var UI = {
     skip:"Omitir",
     navPortfolio:"Portafolio", navServices:"Servicios", navAbout:"Acerca de", navContact:"Contacto",
     addrLine:"Sirviendo al Sur de California",
+    privacyLink:"Privacidad", termsLink:"Términos",
     litClose:"Cerrar",
-    ariaOpenMenu:"Abrir menú", ariaCloseMenu:"Cerrar menú", ariaToggleGrid:"Alternar vista de cuadrícula",
+    ariaOpenMenu:"Abrir menú", ariaCloseMenu:"Cerrar menú", ariaToggleGrid:"Alternar vista de cuadrícula", ariaBack:"Volver al inicio", back:"Volver",
     ariaWordmark:"Juan Serrano — Fotografía de Serrano Studio"
   }
 };
@@ -124,10 +133,7 @@ var bar = document.getElementById("bar");
 var intro = document.getElementById("intro");
 var film = document.getElementById("film");
 var skipBtn = document.getElementById("skip");
-var menu = document.getElementById("menu");
-var menuBtn = document.getElementById("menuBtn");
 var gridBtn = document.getElementById("gridBtn");
-var avatarImg = document.getElementById("avatar");
 var lit = document.getElementById("lit");
 var plate = lit.querySelector(".plate");
 var litImg = document.getElementById("litImg");
@@ -149,60 +155,6 @@ if (splashLogo){
   }, {once:true});
 }
 
-/* ---------- image decode / downscale ---------- */
-function cardDecodeMax(){
-  var w = window.innerWidth;
-  if (w<=380) return 420;
-  if (w<=640) return 520;
-  if (w<=900) return 640;
-  return 760;
-}
-function decodeDownscale(src, maxDim){
-  return new Promise(function(resolve){
-    var img = new Image();
-    img.onload = function(){
-      try{
-        var w = img.naturalWidth, h = img.naturalHeight;
-        if (!w || !h || (w<=maxDim && h<=maxDim)){ resolve(src); return; }
-        var scale = Math.min(1, maxDim/Math.max(w,h));
-        var cw = Math.max(1, Math.round(w*scale));
-        var ch = Math.max(1, Math.round(h*scale));
-        var canvas = document.createElement("canvas");
-        canvas.width = cw; canvas.height = ch;
-        var ctx = canvas.getContext("2d");
-        ctx.drawImage(img,0,0,cw,ch);
-        canvas.toBlob(function(blob){
-          resolve(blob ? URL.createObjectURL(blob) : src);
-        }, "image/webp", 0.88);
-      }catch(e){ resolve(src); }
-    };
-    img.onerror = function(){ resolve(src); };
-    img.src = src;
-  });
-}
-function decodeAvatar(src, maxWidth){
-  return new Promise(function(resolve){
-    var img = new Image();
-    img.onload = function(){
-      try{
-        var w = img.naturalWidth, h = img.naturalHeight;
-        if (!w || w<=maxWidth){ resolve(src); return; }
-        var scale = maxWidth/w;
-        var cw = maxWidth, ch = Math.max(1, Math.round(h*scale));
-        var canvas = document.createElement("canvas");
-        canvas.width = cw; canvas.height = ch;
-        var ctx = canvas.getContext("2d");
-        ctx.drawImage(img,0,0,cw,ch);
-        canvas.toBlob(function(blob){
-          resolve(blob ? URL.createObjectURL(blob) : src);
-        }, "image/webp", 0.88);
-      }catch(e){ resolve(src); }
-    };
-    img.onerror = function(){ resolve(src); };
-    img.src = src;
-  });
-}
-
 /* ---------- splash progress ---------- */
 var splashDone = false;
 var splashDoneCallbacks = [];
@@ -213,7 +165,7 @@ function finishSplashDone(){
   cbs.forEach(function(cb){ cb(); });
 }
 
-var splashTotal = N + 1; /* stills + film */
+var splashTotal = N + 1; /* 21 stills + film */
 var splashLoaded = 0;
 var splashStarted = performance.now();
 var splashMinTimer = null, splashMaxTimer = null, splashFinished = false;
@@ -225,7 +177,9 @@ function splashReport(){
 }
 function maybeFinishSplash(){
   var elapsed = performance.now() - splashStarted;
-  if (splashLoaded>=splashTotal && elapsed>=1150) finishSplash();
+  /* Don't hold the splash for every last photo — once most are in, go;
+     the rest fade into the sphere as they arrive. */
+  if (splashLoaded >= Math.ceil(splashTotal*0.7) && elapsed>=800) finishSplash();
 }
 function finishSplash(){
   if (splashFinished) return;
@@ -242,8 +196,8 @@ function finishSplash(){
     }, 950);
   });
 }
-splashMinTimer = setTimeout(maybeFinishSplash, 1150);
-splashMaxTimer = setTimeout(finishSplash, 9000);
+splashMinTimer = setTimeout(maybeFinishSplash, 800);
+splashMaxTimer = setTimeout(finishSplash, 3500); /* slow connection: never wait longer than this */
 
 /* ---------- sphere geometry ---------- */
 var GA = Math.PI * (3 - Math.sqrt(5));
@@ -256,7 +210,7 @@ photos.forEach(function(p, i){
   var z = Math.sin(theta) * rad;
   var lat = Math.asin(y) * 180/Math.PI;
   var lon = Math.atan2(x,z) * 180/Math.PI;
-  cards.push({idx:i, ux:x, uy:y, uz:z, lat:lat, lon:lon, tall:p.tall, photo:p, thumbSrc:null, lastOpacity:null, lastDim:null});
+  cards.push({idx:i, ux:x, uy:y, uz:z, lat:lat, lon:lon, tall:p.tall, ar:p.ar, photo:p, thumbSrc:null, lastOpacity:null, lastDim:null});
 });
 
 /* build sphere card DOM */
@@ -307,20 +261,27 @@ photos.forEach(function(p, i){
   gridFigs.push({el:fig, img:img, cap:cap});
 });
 
-/* decode all photos */
-var decodeMax = cardDecodeMax();
+/* Load the sphere/grid photos from assets/photos/thumbs (≤760px, ~60KB
+   each — about 1MB total instead of ~6MB of originals). The full-size
+   file is only fetched when a photo is opened in the lightbox. */
+var loadedOnce = {};
 photos.forEach(function(p, i){
-  var src = "assets/photos/" + p.id + ".jpg";
-  decodeDownscale(src, decodeMax).then(function(thumb){
-    cards[i].thumbSrc = thumb;
-    cards[i].img.src = thumb;
+  var src = "assets/photos/thumbs/" + p.id + ".jpg";
+  function done(){
+    cards[i].thumbSrc = src;
+    cards[i].img.src = src;
     cards[i].img.classList.add("in");
-    gridFigs[i].img.src = thumb;
+    gridFigs[i].img.src = src;
     splashReport();
+  }
+  if (loadedOnce[p.id]){ loadedOnce[p.id].then(done); return; } /* repeated photos share one download */
+  loadedOnce[p.id] = new Promise(function(resolve){
+    var im = new Image();
+    im.decoding = "async";
+    im.onload = im.onerror = function(){ resolve(); };
+    im.src = src;
   });
-});
-decodeAvatar("assets/avatar.jpeg", 160).then(function(src){
-  avatarImg.src = src;
+  loadedOnce[p.id].then(done);
 });
 
 /* ---------- layout (position cards on sphere) ---------- */
@@ -333,10 +294,34 @@ function computeLayout(){
   else if (w<=640){ hr=0.42; wr=0.52; floor=120; scale=0.46; }
   else { hr=0.46; wr=0.58; floor=155; scale=0.47; }
   var r = Math.max(floor, Math.min(480, h*hr, w*wr));
-  var cardW = Math.round(Math.max(72, r*scale));
   var p;
   if (w<=380) p=620; else if (w<=640) p=760; else if (w<=900) p=920; else p=1150;
+  /* Shrink the sphere until every card — including the near ones that
+     perspective magnifies, and the extra zoom when scrolled in — stays
+     inside the screen with a gutter, so no photo is cut by the edge. */
+  var gutter = w<=640 ? 14 : 28;
+  var halfW = w/2 - gutter, halfH = h/2 - gutter;
+  for (var tries=0; tries<60; tries++){
+    var cwTry = Math.max(64, r*scale);
+    if (sphereExtent(r, p, cwTry/2) <= Math.min(halfW, halfH)) break;
+    r *= 0.97;
+  }
+  var cardW = Math.round(Math.max(64, r*scale));
   return {R:r, cw:cardW, persp:p};
+}
+/* Largest on-screen distance from the sphere's center reached by a card's
+   outer edge, over all positions around the sphere (cards face outward,
+   so their half-width shrinks with cos as they turn edge-on). */
+function sphereExtent(r, p, halfCard){
+  var camZMax = Math.min(64, r*0.12);
+  var maxE = 0;
+  for (var a=0; a<=90; a+=3){
+    var t = a*Math.PI/180;
+    var z = r*Math.cos(t) + camZMax;
+    var e = (r*Math.sin(t) + halfCard*Math.cos(t)) * p / Math.max(1, p - z);
+    if (e > maxE) maxE = e;
+  }
+  return maxE;
 }
 function layoutSphere(force){
   var w = window.innerWidth, h = window.innerHeight;
@@ -350,16 +335,15 @@ function layoutSphere(force){
   cards.forEach(function(c){
     var tx = c.ux*R, ty = -c.uy*R, tz = c.uz*R;
     c.el.style.transform = "translate3d(" + tx + "px," + ty + "px," + tz + "px) rotateY(" + c.lon + "deg) rotateX(" + c.lat + "deg)";
-    c.el.style.width = cw + "px";
-    if (c.tall){
-      c.el.style.height = (cw*1.25) + "px";
-      c.el.style.marginLeft = (-cw/2) + "px";
-      c.el.style.marginTop = (-cw*0.625) + "px";
-    } else {
-      c.el.style.height = (cw/1.5) + "px";
-      c.el.style.marginLeft = (-cw/2) + "px";
-      c.el.style.marginTop = (-cw/3) + "px";
-    }
+    /* Same area as a cw x cw/1.5 landscape card, in the photo's own
+       shape; portrait cards are capped at cw tall so they don't tower. */
+    var area = cw * cw / 1.5;
+    var ch = Math.min(cw, Math.sqrt(area / c.ar));
+    var cwi = ch * c.ar;
+    c.el.style.width = cwi + "px";
+    c.el.style.height = ch + "px";
+    c.el.style.marginLeft = (-cwi/2) + "px";
+    c.el.style.marginTop = (-ch/2) + "px";
   });
 }
 layoutSphere(true);
@@ -395,7 +379,7 @@ function rotPoint(x,y,z,sxDeg,syDeg){
 /* ---------- camera state ---------- */
 var spin = 0, tilt = -4, camZ = 0;
 var dragX = 0, dragY = 0, velX = 0, velY = 0;
-var pitchLimit = 32;
+var pitchLimit = 70; /* how far it tilts up/down (was 32 — felt stuck vertically) */
 var focused = -1;
 var isDragging = false;
 
@@ -457,13 +441,15 @@ stage.addEventListener("pointerdown", function(e){
   dragState = {
     id:e.pointerId, startX:e.clientX, startY:e.clientY,
     lastX:e.clientX, lastY:e.clientY,
-    type:e.pointerType, decided:e.pointerType!=="touch",
+    type:e.pointerType,
     captured:false, moved:0, cardEl:cardEl
   };
-  if (dragState.decided){
-    try{ stage.setPointerCapture(e.pointerId); dragState.captured = true; }catch(err){}
-    isDragging = true; velX = 0; velY = 0;
-  }
+  /* Every pointer — touch included — rotates the sphere in any direction.
+     (Touch used to hand vertical swipes to page scrolling, so on phones
+     the ball could only spin sideways.) */
+  try{ stage.setPointerCapture(e.pointerId); dragState.captured = true; }catch(err){}
+  isDragging = true; velX = 0; velY = 0;
+  if (e.pointerType === "touch") document.body.classList.add("touched");
 });
 window.addEventListener("pointermove", function(e){
   if (!dragState || e.pointerId !== dragState.id) return;
@@ -473,27 +459,14 @@ window.addEventListener("pointermove", function(e){
   var totalDy = e.clientY - dragState.startY;
   dragState.moved = Math.max(dragState.moved, Math.hypot(totalDx, totalDy));
 
-  if (!dragState.decided){
-    var total = Math.hypot(totalDx, totalDy);
-    if (total > 10){
-      if (Math.abs(totalDy) > Math.abs(totalDx) * 1.15){
-        dragState = null;
-        return;
-      } else {
-        dragState.decided = true;
-        try{ stage.setPointerCapture(e.pointerId); dragState.captured = true; }catch(err){}
-        isDragging = true; velX = 0; velY = 0;
-      }
-    } else {
-      return;
-    }
-  }
-
-  dragX += dx * 0.13;
-  dragY += dy * 0.13;
+  /* Fingers cover less distance than a mouse on a small screen, so touch
+     turns the ball faster per pixel. */
+  var k = dragState.type === "touch" ? 0.24 : 0.13;
+  dragX += dx * k;
+  dragY += dy * k;
   clampPitch();
-  velX = dx * 0.13;
-  velY = dy * 0.13;
+  velX = dx * k;
+  velY = dy * k;
   dragState.lastX = e.clientX;
   dragState.lastY = e.clientY;
 });
@@ -517,7 +490,7 @@ window.addEventListener("pointercancel", function(){ isDragging = false; dragSta
 function applyLang(lang){
   if (!UI[lang]) lang = "en";
   currentLang = lang;
-  try{ localStorage.setItem("ss_lang", lang); }catch(e){}
+  if (window.ssRememberLang) window.ssRememberLang(lang); else { try{ localStorage.setItem("ss_lang", lang); }catch(e){} }
   var t = UI[lang];
 
   document.documentElement.lang = lang;
@@ -535,8 +508,9 @@ function applyLang(lang){
     if (t.headlineWords[i] !== undefined) span.textContent = t.headlineWords[i];
   });
 
-  menuBtn.setAttribute("aria-label", menuOpen ? t.ariaCloseMenu : t.ariaOpenMenu);
   gridBtn.setAttribute("aria-label", t.ariaToggleGrid);
+  var bb = document.getElementById("backBtn");
+  if (bb) bb.setAttribute("aria-label", t.ariaBack);
   var wordmarkA = document.querySelector(".wordmark");
   if (wordmarkA) wordmarkA.setAttribute("aria-label", t.ariaWordmark);
 
@@ -568,40 +542,24 @@ document.querySelectorAll(".langbtn").forEach(function(btn){
   btn.addEventListener("click", function(){ applyLang(btn.getAttribute("data-lang")); });
 });
 
-/* ---------- menu ---------- */
-var menuOpen = false;
-function openMenu(){
-  menuOpen = true;
-  document.body.classList.add("menuopen");
-  menu.classList.add("open");
-  menuBtn.setAttribute("aria-expanded","true");
-  menuBtn.setAttribute("aria-label","Close menu");
-}
-function closeMenu(){
-  menuOpen = false;
-  document.body.classList.remove("menuopen");
-  menu.classList.remove("open");
-  menuBtn.setAttribute("aria-expanded","false");
-  menuBtn.setAttribute("aria-label","Open menu");
-}
-menuBtn.addEventListener("click", function(){ menuOpen ? closeMenu() : openMenu(); });
-var menuGridLink = menu.querySelector("[data-grid]");
-if (menuGridLink){
-  menuGridLink.addEventListener("click", function(e){ e.preventDefault(); closeMenu(); toggleGrid(true); });
-}
-menu.querySelectorAll("[data-close-menu]").forEach(function(a){
-  a.addEventListener("click", function(e){ e.preventDefault(); closeMenu(); });
-});
-menu.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
-  a.addEventListener("click", function(){ closeMenu(); });
-});
-
 /* ---------- grid toggle ---------- */
 function toggleGrid(force){
   var show = (typeof force === "boolean") ? force : !document.body.classList.contains("gridview");
   document.body.classList.toggle("gridview", show);
 }
 gridBtn.addEventListener("click", function(){ toggleGrid(); });
+
+/* ---------- back to start ----------
+   Leaving the zoomed-in sphere means scrolling back up, which isn't
+   discoverable on a phone (the whole screen is the drag surface), so
+   give an explicit way back from both the deep sphere and the grid. */
+var backBtn = document.getElementById("backBtn");
+if (backBtn){
+  backBtn.addEventListener("click", function(){
+    toggleGrid(false);
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+}
 
 /* ---------- lightbox ---------- */
 var litToken = 0;
@@ -682,7 +640,6 @@ lit.querySelectorAll("[data-close]").forEach(function(el){
 window.addEventListener("keydown", function(e){
   if (e.key === "Escape"){
     if (document.body.classList.contains("lit")) closeLightbox();
-    else if (menuOpen) closeMenu();
     else if (document.body.classList.contains("gridview")) toggleGrid(false);
   }
 });

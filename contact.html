@@ -3,13 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Contact — Juan Serrano | Serrano Studio Photography</title>
-<meta name="description" content="Contact Juan Serrano of Serrano Studio Photography to book sports, portrait, or wedding photography in Southern California.">
-<link rel="icon" href="assets/logo-white.png">
+<title>Book a Photographer in Southern California | Serrano Studio Photography</title>
+<meta name="description" content="Request a quote from Juan Serrano for quinceañera, wedding, photoshoot, photo booth or sports photography. Email, phone or WhatsApp (213) 904-3004.">
+<link rel="canonical" href="https://juanserranostudio.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Serrano Studio Photography">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_US">
+<meta property="og:title" content="Book a Photographer in Southern California | Serrano Studio Photography">
+<meta property="og:description" content="Request a quote from Juan Serrano for quinceañera, wedding, photoshoot, photo booth or sports photography. Email, phone or WhatsApp (213) 904-3004.">
+<meta property="og:url" content="https://juanserranostudio.com/contact.html">
+<meta property="og:image" content="https://juanserranostudio.com/assets/share.jpg">
+<meta property="og:image:alt" content="Serrano Studio Photography — Juan Serrano">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Book a Photographer in Southern California | Serrano Studio Photography">
+<meta name="twitter:description" content="Request a quote from Juan Serrano for quinceañera, wedding, photoshoot, photo booth or sports photography. Email, phone or WhatsApp (213) 904-3004.">
+<meta name="twitter:image" content="https://juanserranostudio.com/assets/share.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=202611130009">
 </head>
 <body class="content revealed">
 
@@ -18,14 +34,7 @@
     <img src="assets/logo-mono.png" alt="">
     <span class="wordmark-fallback">Juan<em>Serrano</em></span>
   </a>
-  <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
-    <span class="menu-label" data-i18n="menuLabel">Menu</span>
-    <span class="bars"><i></i><i></i></span>
-  </button>
-</header>
-
-<div id="menu">
-  <nav>
+  <nav class="site-nav">
     <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
     <a href="services.html" data-i18n="navServices">Services</a>
     <a href="about.html" data-i18n="navAbout">About</a>
@@ -37,11 +46,7 @@
       <button type="button" class="langbtn" data-lang="es" aria-pressed="false">ES</button>
     </span>
   </nav>
-  <div class="addr">
-    <span data-i18n="addrLine">Serving Southern California</span><br>
-    <a href="mailto:info@juanserranostudio.com">info@juanserranostudio.com</a>
-  </div>
-</div>
+</header>
 
 <main class="content-page">
   <a class="back-home" href="index.html" data-i18n="backHome">Home</a>
@@ -54,7 +59,7 @@
       <div class="contact-block">
         <h2 data-i18n="directTitle">Direct Contact</h2>
         <p><a class="plain" href="mailto:info@juanserranostudio.com">info@juanserranostudio.com</a></p>
-        <p><a class="plain" href="tel:+15623963548">(562) 396-3548</a></p>
+        <p><a class="plain" href="tel:+12139043004">(213) 904-3004</a></p>
       </div>
       <div class="contact-block">
         <h2 data-i18n="supportTitle">Client Support</h2>
@@ -67,7 +72,7 @@
       <div class="contact-block">
         <h2 data-i18n="quickTitle">Quick Contact</h2>
         <div class="cta-row">
-          <a class="cta-btn" id="waBtn" href="https://wa.me/15623963548" target="_blank" rel="noopener" data-i18n="waBtn">WhatsApp</a>
+          <a class="cta-btn" id="waBtn" href="https://wa.me/12139043004" target="_blank" rel="noopener" data-i18n="waBtn">WhatsApp</a>
           <a class="cta-btn ghost" href="mailto:info@juanserranostudio.com" data-i18n="ctaEmail">Email the Studio</a>
         </div>
         <div class="social-row">
@@ -79,7 +84,7 @@
     </div>
 
     <div class="contact-col">
-      <form class="quote-form" id="quoteForm" aria-labelledby="quoteHeading">
+      <form class="quote-form" id="quoteForm" aria-labelledby="quoteHeading" novalidate>
         <h2 id="quoteHeading" data-i18n="quoteTitle">Request a Quote</h2>
         <div class="row2">
           <div>
@@ -94,54 +99,93 @@
         <div class="row2">
           <div>
             <label for="qPhone" data-i18n="lblPhone">Phone</label>
-            <input id="qPhone" name="phone" type="tel" autocomplete="tel">
+            <input id="qPhone" name="phone" type="tel" required autocomplete="tel">
           </div>
           <div>
             <label for="qService" data-i18n="lblService">What do you need?</label>
             <select id="qService" name="service">
-              <option data-i18n="optSports">Sports</option>
-              <option data-i18n="optPortrait">Portrait</option>
-              <option data-i18n="optWeddings">Wedding</option>
-              <option data-i18n="optQuince">Quinceañera</option>
-              <option data-i18n="optOther">Something else</option>
+              <option value="Quinceañera" data-i18n="optQuince">Quinceañera</option>
+              <option value="Wedding" data-i18n="optWeddings">Wedding</option>
+              <option value="Photo Booth" data-i18n="optBooth">Photo Booth</option>
+              <option value="Photoshoot" data-i18n="optPortrait">Photoshoot</option>
+              <option value="Sports" data-i18n="optSports">Sports</option>
+              <option value="Something else" data-i18n="optOther">Something else</option>
             </select>
           </div>
         </div>
         <div class="row2">
           <div>
             <label for="qDate" data-i18n="lblDate">Event Date</label>
-            <input id="qDate" name="date" type="date">
+            <input id="qDate" name="date" type="date" required>
           </div>
           <div>
             <label for="qLocation" data-i18n="lblLocation">Location</label>
-            <input id="qLocation" name="location" type="text">
+            <input id="qLocation" name="location" type="text" required>
           </div>
         </div>
         <div>
           <label for="qMessage" data-i18n="lblMessage">Project Details</label>
           <textarea id="qMessage" name="message"></textarea>
         </div>
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="consent-field">
+          <input id="qConsent" name="consent" type="checkbox" required>
+          <label for="qConsent" data-i18n-html="consent">I agree to the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>, and consent to Serrano Studio Photography contacting me about this request.</label>
+        </div>
         <div>
-          <button type="submit" class="cta-btn" data-i18n="submitBtn">Send Quote Request</button>
-          <p class="form-note" data-i18n="formNote">Opens your email app with these details filled in — nothing is sent from this page.</p>
+          <button type="submit" class="cta-btn" id="qSubmit" data-i18n="submitBtn">Send Quote Request</button>
+          <p class="form-note" id="qStatus" role="status" aria-live="polite" data-i18n="formNote">Goes straight to the studio’s inbox — we’ll reply by email.</p>
         </div>
       </form>
     </div>
   </div>
-
-  <div class="foot">
-    <span data-i18n="addrLine">Serving Southern California</span> · <a href="mailto:info@juanserranostudio.com">info@juanserranostudio.com</a>
-  </div>
 </main>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="foot-logo" href="index.html" aria-label="Serrano Studio Photography — Home"><img src="assets/logo-mono.png" alt="Serrano Studio Photography"></a>
+      <p data-i18n="footTagline">Quinceañera, wedding, portrait and sports photography in Southern California.</p>
+    </div>
+    <nav class="foot-col" aria-label="Footer">
+      <p class="foot-h" data-i18n="footExplore">Explore</p>
+      <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+      <a href="services.html" data-i18n="navServices">Services</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="foot-col">
+      <p class="foot-h" data-i18n="footContact">Contact</p>
+      <a href="mailto:info@juanserranostudio.com">info@juanserranostudio.com</a>
+      <a href="tel:+12139043004">(213) 904-3004</a>
+      <a href="https://wa.me/12139043004" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h" data-i18n="footFollow">Follow</p>
+      <a href="https://www.instagram.com/fyjuansh/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <nav class="foot-col" aria-label="Legal">
+      <p class="foot-h" data-i18n="footLegal">Legal</p>
+      <a href="privacy.html" data-i18n="privacyLink">Privacy Policy</a>
+      <a href="terms.html" data-i18n="termsLink">Terms &amp; Conditions</a>
+      <a href="cookie-policy.html" data-i18n="cookieLink">Cookie Policy</a>
+      <a href="refund-policy.html" data-i18n="refundLink">Refund Policy</a>
+      <a href="accessibility.html" data-i18n="accessLink">Accessibility</a>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Serrano Studio Photography · Juan Serrano. <span data-i18n="footRights">All rights reserved.</span></span>
+  </div>
+</footer>
+
 
 <div id="dot"></div>
 
-<script src="nav.js"></script>
+<script src="nav.js?v=202611130009"></script>
 <script>
-var chrome_ = initSiteChrome({
+var chrome_UI = {
   en:{
-    title:"Contact — Juan Serrano | Serrano Studio Photography",
-    metaDesc:"Contact Juan Serrano of Serrano Studio Photography to book sports, portrait, or wedding photography in Southern California.",
+    title:"Book a Photographer in Southern California | Serrano Studio Photography",
+    metaDesc:"Request a quote from Juan Serrano for quinceañera, wedding, photoshoot, photo booth or sports photography. Email, phone or WhatsApp (213) 904-3004.",
     menuLabel:"Menu",
     navPortfolio:"Portfolio", navServices:"Services", navAbout:"About", navContact:"Contact",
     addrLine:"Serving Southern California",
@@ -156,13 +200,19 @@ var chrome_ = initSiteChrome({
     quoteTitle:"Request a Quote",
     lblName:"Name", lblEmail:"Email", lblPhone:"Phone", lblService:"What do you need?",
     lblDate:"Event Date", lblLocation:"Location", lblMessage:"Project Details",
-    optSports:"Sports", optPortrait:"Portrait", optWeddings:"Wedding", optQuince:"Quinceañera", optOther:"Something else",
+    optSports:"Sports", optPortrait:"Photoshoot", optWeddings:"Wedding", optQuince:"Quinceañera", optBooth:"Photo Booth", optOther:"Something else",
     submitBtn:"Send Quote Request",
-    formNote:"Opens your email app with these details filled in — nothing is sent from this page."
+    formNote:"Goes straight to the studio’s inbox — we’ll reply by email.",
+    sending:"Sending…",
+    sent:"Thank you! Your request was sent — Juan will reply by email soon.",
+    sendFail:"Sorry — that didn’t go through. Please try again, or call/WhatsApp (213) 904-3004.",
+    consent:"I agree to the <a href=\"privacy.html\">Privacy Policy</a> and <a href=\"terms.html\">Terms &amp; Conditions</a>, and consent to Serrano Studio Photography contacting me about this request.",
+    missing:"Please complete the fields marked in red.",
+    badEmail:"Please enter a valid email address."
   },
   es:{
-    title:"Contacto — Juan Serrano | Serrano Studio Photography",
-    metaDesc:"Contacta a Juan Serrano, de Serrano Studio Photography, para reservar fotografía deportiva, de retrato o de bodas en el Sur de California.",
+    title:"Reserva un Fotógrafo en el Sur de California | Serrano Studio Photography",
+    metaDesc:"Solicita una cotización a Juan Serrano para quinceañeras, bodas, photoshoots, photobooth o deportes. Correo, teléfono o WhatsApp (213) 904-3004.",
     menuLabel:"Menú",
     navPortfolio:"Portafolio", navServices:"Servicios", navAbout:"Acerca de", navContact:"Contacto",
     addrLine:"Sirviendo al Sur de California",
@@ -177,30 +227,92 @@ var chrome_ = initSiteChrome({
     quoteTitle:"Solicitar Cotización",
     lblName:"Nombre", lblEmail:"Correo", lblPhone:"Teléfono", lblService:"¿Qué necesitas?",
     lblDate:"Fecha del Evento", lblLocation:"Ubicación", lblMessage:"Detalles del Proyecto",
-    optSports:"Deportes", optPortrait:"Retrato", optWeddings:"Boda", optQuince:"Quinceañera", optOther:"Algo más",
+    optSports:"Deportes", optPortrait:"Photoshoot", optWeddings:"Boda", optQuince:"Quinceañera", optBooth:"Photobooth", optOther:"Algo más",
     submitBtn:"Enviar Solicitud",
-    formNote:"Abre tu aplicación de correo con estos datos ya completados — esta página no envía nada por sí misma."
+    formNote:"Llega directo al correo del estudio — te responderemos por email.",
+    sending:"Enviando…",
+    sent:"¡Gracias! Tu solicitud fue enviada — Juan te responderá por correo pronto.",
+    sendFail:"Lo sentimos — no se pudo enviar. Inténtalo de nuevo, o llama/escribe por WhatsApp al (213) 904-3004.",
+    consent:"Acepto la <a href=\"privacy.html\">Política de Privacidad</a> y los <a href=\"terms.html\">Términos y Condiciones</a>, y doy mi consentimiento para que Serrano Studio Photography me contacte sobre esta solicitud.",
+    missing:"Por favor completa los campos marcados en rojo.",
+    badEmail:"Por favor ingresa un correo válido."
   }
-});
+};
+var chrome_ = initSiteChrome(chrome_UI);
 
+/* Quote form → FormSubmit.co (free form-to-email relay, no backend
+   needed). Submissions arrive at info@juanserranostudio.com. The very
+   first submission triggers a one-time activation email to that inbox —
+   click "Activate" in it or nothing is delivered. Sending happens in the
+   background; the visitor's email app is never opened. */
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/info@juanserranostudio.com";
 var quoteForm = document.getElementById("quoteForm");
+var qSubmit = document.getElementById("qSubmit");
+var qStatus = document.getElementById("qStatus");
+function L(){ var l = document.documentElement.lang === "es" ? "es" : "en"; return chrome_UI[l]; }
 quoteForm.addEventListener("submit", function(e){
   e.preventDefault();
   var f = quoteForm;
-  var lines = [
-    "Name: " + f.name.value,
-    "Email: " + f.email.value,
-    "Phone: " + f.phone.value,
-    "Service: " + f.service.options[f.service.selectedIndex].text,
-    "Event date: " + f.date.value,
-    "Location: " + f.location.value,
-    "",
-    f.message.value
-  ];
-  var subject = encodeURIComponent("Quote request — " + f.service.options[f.service.selectedIndex].text);
-  var body = encodeURIComponent(lines.join("\n"));
-  window.location.href = "mailto:info@juanserranostudio.com?subject=" + subject + "&body=" + body;
+  if (f._honey.value) return; /* bot */
+  /* Mark every missing/invalid field in red and stop — no send, no camera effect. */
+  var bad = [].filter.call(f.querySelectorAll("[required]"), function(el){ return !el.checkValidity(); });
+  f.querySelectorAll(".field-error").forEach(function(w){ w.classList.remove("field-error"); });
+  if (bad.length){
+    bad.forEach(function(el){
+      el.setAttribute("aria-invalid", "true");
+      el.parentNode.classList.add("field-error");
+    });
+    qStatus.removeAttribute("data-i18n");
+    qStatus.classList.add("is-error");
+    var onlyEmail = bad.length === 1 && bad[0].type === "email" && bad[0].value;
+    qStatus.textContent = onlyEmail ? L().badEmail : L().missing;
+    bad[0].focus();
+    return;
+  }
+  qStatus.classList.remove("is-error");
+  var service = f.service.value;
+  var data = {
+    name: f.name.value, email: f.email.value, phone: f.phone.value,
+    service: service, event_date: f.date.value, location: f.location.value,
+    message: f.message.value,
+    _subject: "Quote request — " + service + " — " + f.name.value,
+    _replyto: f.email.value,
+    consent: "Agreed to Privacy Policy & Terms on " + new Date().toISOString(),
+    _template: "table",
+    _captcha: "false"
+  };
+  qSubmit.disabled = true;
+  qStatus.removeAttribute("data-i18n");
+  qStatus.textContent = L().sending;
+  fetch(FORM_ENDPOINT, {
+    method: "POST",
+    headers: {"Content-Type": "application/json", "Accept": "application/json"},
+    body: JSON.stringify(data)
+  }).then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); })
+    .then(function(res){
+      if (!res.ok || String(res.j.success) !== "true") throw new Error(res.j.message || "send failed");
+      quoteForm.reset();
+      quoteForm.classList.add("sent");
+      qStatus.textContent = L().sent;
+    })
+    .catch(function(){
+      /* Keep what they typed so they can retry — never bounce them to an email app. */
+      qStatus.classList.add("is-error");
+      qStatus.textContent = L().sendFail;
+    })
+    .then(function(){ qSubmit.disabled = false; });
 });
+
+quoteForm.addEventListener("input", clearErr);
+quoteForm.addEventListener("change", clearErr);
+function clearErr(e){
+  var el = e.target;
+  if (el.hasAttribute("required") && el.checkValidity()){
+    el.removeAttribute("aria-invalid");
+    el.parentNode.classList.remove("field-error");
+    if (!quoteForm.querySelector(".field-error")){ qStatus.classList.remove("is-error"); qStatus.textContent = ""; }
+  }
+}
 
 if (location.hash === "#quote"){
   var qf = document.getElementById("quoteForm");
