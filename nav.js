@@ -5,7 +5,7 @@
    UI object overrides any of these. */
 var SHARED = {
   en:{
-    navPortfolio:"Portfolio", navServices:"Services", navAbout:"About", navContact:"Contact",
+    navPortfolio:"Portfolio", navServices:"Services", navAbout:"About", navContact:"Contact", navGallery:"Client Gallery",
     privacyLink:"Privacy Policy", termsLink:"Terms & Conditions", cookieLink:"Cookie Policy",
     refundLink:"Refund Policy", accessLink:"Accessibility", footLegal:"Legal",
     footCtaLine:"Let’s capture your day.", footCtaBtn:"Request a Quote",
@@ -14,7 +14,7 @@ var SHARED = {
     footRights:"All rights reserved."
   },
   es:{
-    navPortfolio:"Portafolio", navServices:"Servicios", navAbout:"Acerca de", navContact:"Contacto",
+    navPortfolio:"Portafolio", navServices:"Servicios", navAbout:"Acerca de", navContact:"Contacto", navGallery:"Galería de Clientes",
     privacyLink:"Política de Privacidad", termsLink:"Términos y Condiciones", cookieLink:"Política de Cookies",
     refundLink:"Política de Reembolsos", accessLink:"Accesibilidad", footLegal:"Legal",
     footCtaLine:"Capturemos tu día.", footCtaBtn:"Solicitar Cotización",
